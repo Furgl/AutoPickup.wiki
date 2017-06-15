@@ -2,6 +2,8 @@
 _Note: Tab completion works with all of these commands._  
 ## Blacklist
 The blacklist allows you to select items that you never want to enter your inventory. Items on your blacklist will not be picked up off of the ground and instead of going directly into your inventory, they will drop normally from a block that is broken or mob that is killed. Items can be added or removed from your blacklist or you can completely clear your blacklist with in-game commands.
+
+The blacklist can be temporarily ignored, with respect to picking up items, while holding the Ignore Blacklist keybind (default LMENU/left ALT).
 ### /b or /blacklist
 The blacklist can be accessed with /b or /blacklist; these two commands are used interchangeably in this guide. These two commands will display all current items in your blacklist.  
 ![](https://i.gyazo.com/39d8e301e81291515bd0c438cdecc113.png)  
